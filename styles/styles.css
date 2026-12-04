@@ -1,0 +1,75 @@
+/* CSS RESET */
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+
+.container{
+  background-color: #e1e1fc;
+  min-height: 100vh;
+  border: 10px solid #222242;
+}
+
+.content{
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.image_container img{
+
+height: 350px;
+width: 300px;
+border-radius: 50%;
+}
+
+.top_section{
+  display: flex;
+  justify-content: space-between ;
+  align-items: flex-end;
+
+}
+
+.top_section h1{
+  font-size: 3rem;
+}
+
+.top_section h4{
+  font-size: 20px;
+}
+
+.top_section{
+  margin-top: 10%;
+  
+}
+
+.mid_section{
+
+   margin-top: 10%;
+}
+
+.mid_section h2{
+font-size: 4em;
+text-transform: uppercase;
+}
+
+.mid_section p{
+  font-style: italic;
+}
+
+.footer_section{
+  margin-top: 10%;
+}
+
+.biographies h3{
+  font-size: 2em;
+}
+
+.footer_section h4{
+  margin-top: 5%;
+  text-align: end;
+}
+
+
+
